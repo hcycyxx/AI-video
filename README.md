@@ -1,6 +1,6 @@
 # AI视频
 
-[![版本 v2026.12.12](https://img.shields.io/badge/release-v2026.12.12-126c85)](https://github.com/hcycyxx/AI-video/releases/tag/v2026.12.12)
+[![版本 v2026.12.12.2](https://img.shields.io/badge/release-v2026.12.12.2-126c85)](https://github.com/hcycyxx/AI-video/releases/tag/v2026.12.12.2)
 [![MP4 原片](https://img.shields.io/badge/video-MP4-4d52b4)](https://github.com/hcycyxx/AI-video/releases)
 [![WebGL 互动场景](https://img.shields.io/badge/interactive-WebGL-037765)](bottle-ocean-60fps/)
 
@@ -8,7 +8,7 @@
 
 这里收录了我和 AI 一起做的短片与动画。你可以直接看成片，也可以打开工程，改一段运镜、挪一盏灯，或者让声音比画面再早一秒。
 
-**[下载《瓶中沧海》· 60 秒](https://github.com/hcycyxx/AI-video/releases/download/v2026.12.12/bottle-ocean-60fps.mp4)**　·　[全部原片](https://github.com/hcycyxx/AI-video/releases/tag/v2026.12.12)　·　[下载工程与中文说明](https://github.com/hcycyxx/AI-video/archive/refs/heads/main.zip)　·　[更新记录](CHANGELOG.md)
+**[下载《瓶中沧海》· 60 秒](https://github.com/hcycyxx/AI-video/releases/download/v2026.12.12/bottle-ocean-60fps.mp4)**　·　[全部原片](https://github.com/hcycyxx/AI-video/releases)　·　[下载工程与中文说明](https://github.com/hcycyxx/AI-video/archive/refs/heads/main.zip)　·　[更新记录](CHANGELOG.md)
 
 ## 镜头预览
 
@@ -21,6 +21,8 @@
 | **逆光** · 把日出送到一座永夜城 | **逗号后面** · 把雨声编成歌 |
 | [![《折一盏光》：木桌上的折纸灯展开，照亮旁边的书](docs/images/fold-lamp.jpg)](fold-a-light-r3/) | [![《我电脑里的声音，比现实早了三秒》：虚构桌面上的声音测试窗口](docs/images/three-seconds-early.jpg)](three-seconds-early/) |
 | **折一盏光** · 看光从纸缝里透出来 | **我电脑里的声音，比现实早了三秒** · 戴上耳机，留意那三声轻敲 |
+| [![《模拟世界》：红灯亮起，一把鲜红的伞出现在雨天的街口](docs/images/the-simulation.jpg)](the-simulation/) | [![《星球解剖台》：地球分为地壳、地幔、外核和内核](docs/images/strata-planet-lab.jpg)](strata-planet-lab/) |
+| **模拟世界** · 一把红伞从你面前经过，你能数清是第几次吗？ | **星球解剖台** · 拖开地球，看看炽热的内核 |
 
 以上均为成片截帧。点击画面可查看对应工程。
 
@@ -30,6 +32,8 @@
 
 | 作品与源码 | 时长 | 画面 | 原片下载 |
 | :--- | ---: | :--- | :--- |
+| [模拟世界 · The Simulation](the-simulation/) | 8:00 | 1920×1080 · 60 fps | [MP4 · 327.8 MiB](https://github.com/hcycyxx/AI-video/releases/download/v2026.12.12.2/the-simulation-v2026.12.12.2-1080p60.mp4) |
+| [星球解剖台 · STRATA](strata-planet-lab/) | 1:00 | 1920×1080 · 60 fps | [MP4 · 64.9 MiB](https://github.com/hcycyxx/AI-video/releases/download/v2026.12.12.2/strata-planet-lab-v2026.12.12.2-1080p60.mp4) |
 | [瓶中沧海 · 60 帧版](bottle-ocean-60fps/) | 1:00 | 1920×1080 · 60 fps | [MP4 · 140.2 MiB](https://github.com/hcycyxx/AI-video/releases/download/v2026.12.12/bottle-ocean-60fps.mp4) |
 | [事件视界之外 · Beyond the Event Horizon](beyond-the-event-horizon/) | 3:02 | 1920×1080 · 60 fps | [MP4 · 376.9 MiB](https://github.com/hcycyxx/AI-video/releases/download/v2026.12.12/BEYOND_THE_EVENT_HORIZON.mp4) |
 | [逆光](backlight/) | 2:00 | 1920×1080 · 60 fps | [MP4 · 167.4 MiB](https://github.com/hcycyxx/AI-video/releases/download/v2026.12.12/Astra-Backlight-1080p60.mp4) |
@@ -43,10 +47,12 @@
 | [洗衣机到底把另一只袜子送哪儿了](the-missing-sock/) | 0:19 | 1280×720 · 24 fps | [MP4 · 4.9 MiB](https://github.com/hcycyxx/AI-video/releases/download/v2026.12.12/The-Missing-Sock.mp4) |
 | [瓶中沧海 · 初版](bottle-ocean-original/) | 0:21 | 1920×1080 · 24 fps | [MP4 · 24.6 MiB](https://github.com/hcycyxx/AI-video/releases/download/v2026.12.12/bottle-ocean-original.mp4) |
 
-原片在 [GitHub Releases](https://github.com/hcycyxx/AI-video/releases/tag/v2026.12.12) 的 **Assets** 里单独下载。想确认文件完整，可用 PowerShell 运行 `Get-FileHash .\bottle-ocean-60fps.mp4 -Algorithm SHA256`，与 [SHA-256 清单](docs/SHA256SUMS.txt) 对照。
+原片在 [GitHub Releases](https://github.com/hcycyxx/AI-video/releases) 的 **Assets** 里单独下载。想确认文件完整，可用 PowerShell 运行 `Get-FileHash .\bottle-ocean-60fps.mp4 -Algorithm SHA256`，与 [SHA-256 清单](docs/SHA256SUMS.txt) 对照。
 
 ## 从哪里开始改
 
+- **想拆开地球**：下载并解压 [星球解剖台工程](https://github.com/hcycyxx/AI-video/releases/download/v2026.12.12.2/strata-planet-lab-v2026.12.12.2-source.zip)，用 Chrome 或 Edge 打开 STRATA_PLANET_LAB.html，向右拖动地球。看 [剖面着色器](strata-planet-lab/src/glsl/slice.glsl) 如何绘制四层结构。地表、云和夜光来自 [NASA Earth Observatory，详见署名](strata-planet-lab/SOURCES.md)。
+- **想改电影节奏**：从 [模拟世界工程](https://github.com/hcycyxx/AI-video/releases/download/v2026.12.12.2/the-simulation-v2026.12.12.2-source.zip) 的 [镜头时间线](the-simulation/scripts/shots.h) 和 [配乐脚本](the-simulation/scripts/score.py) 入手。片中的思想实验不是我们生活在模拟中的证据。
 - **想玩互动动画**：先试 [瓶中沧海](bottle-ocean-60fps/) 或 [鹈鹕骑自行车](pelican-coastal-ride/)。在本地浏览器打开对应 HTML 即可。想改电影里的镜头，再看 [镜头脚本](bottle-ocean-60fps/cinema/cam.cjs)。
 - **想做科幻镜头**：在 [事件视界之外](beyond-the-event-horizon/) 里，从 [剪辑时间表](beyond-the-event-horizon/edit/cut-list.tsv) 找到镜头，再对照 [C++ 渲染器](beyond-the-event-horizon/tools/movie.cpp) 理解星光如何弯曲。要修改飞船造型才需要 Blender。
 - **想试声画错位**：看 [三秒](three-seconds-early/) 里的帧号表，找到前后两组敲击相隔的 90 帧，再进 [render.py](three-seconds-early/render.py) 改时间。

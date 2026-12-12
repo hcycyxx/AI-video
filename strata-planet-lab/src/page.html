@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#050810">
+<title>星球解剖台 · 地球 | STRATA</title>
+<meta name="description" content="用手指拆开地球，从地壳到地心，观察四层结构。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' stroke='%23ffac65' stroke-width='2' fill='%2309101a'/%3E%3Cpath d='M16 4V16H28' fill='none' stroke='%23ffac65' stroke-width='2'/%3E%3C/svg%3E">
+<style>/*STYLE*/</style>
+</head>
+<body>
+<main id="app">
+  <div id="field"><canvas id="back" aria-hidden="true"></canvas><canvas id="earth" aria-label="地球立体剖面。左右拖动拆合，上下拖动旋转；可使用键盘左右键拆合，上下键旋转。" tabindex="0"></canvas><canvas id="overlay" aria-hidden="true"></canvas></div>
+  <header>
+    <div class="brand"><svg viewBox="0 0 40 40" class="orb"><circle cx="20" cy="20" r="16.4"/><path d="M16.6 4.1a16.2 16.2 0 0 1-13 18.3 M23 3.8A21.7 21.7 0 0 1 5.5 28 M29.4 6.8A27.3 27.3 0 0 1 10.2 33.1M35.3 14.6A30.4 30.4 0 0 1 18 36.3"/></svg><span>STRATA</span><h1>星球解剖台</h1></div>
+    <div class="actions">
+      <button id="reset" aria-label="重置视角和拆分程度" title="重置"><svg viewBox="0 0 24 24"><path d="M3 5v6h6M3.4 10a8.5 8.5 0 1 1 2 8"/></svg><span>重置</span></button>
+      <button id="spin" title="暂停自转" aria-label="暂停自转" aria-pressed="true"><svg viewBox="0 0 24 24"><path class="pause" d="M8 5v14M16 5v14" stroke-width="3.2"/><path class="play" d="M7 4l12 8-12 8z" fill="currentColor"/></svg></button>
+      <button id="about" title="操作和资料来源" aria-label="操作和资料来源"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7v.3" stroke-width="2.3"/></svg></button>
+    </div>
+  </header>
+  <section class="readout" aria-live="polite">
+    <div class="kicker"><i></i><span id="en">EARTH</span></div>
+    <h2 id="name">地球</h2>
+    <div id="facts"><p></p><p></p></div>
+    <div class="metric"><small id="metric">平均半径</small><div><span id="value">6,371</span><span class="km">km</span></div></div>
+  </section>
+  <div class="key" id="mode"><svg viewBox="0 0 32 22"><path d="M4 3v16m24-16v16M9 11h14M12 7l-4 4 4 4M20 7l4 4-4 4"/></svg><span id="gesture">左右拖动拆合，上下拖动旋转</span></div>
+  <div class="dock">
+   <nav aria-label="选择观测层">
+    <button data-layer="0" aria-pressed="true"><svg viewBox="0 0 26 26"><circle cx="13" cy="13" r="10"/><ellipse cx="13" cy="13" rx="4.6" ry="10"/><path d="M3 13h20M5 7h16M5 19h16"/></svg>全景</button>
+    <button data-layer="1"><svg viewBox="0 0 26 26"><circle cx="13" cy="13" r="10" stroke-width="3"/><circle cx="13" cy="13" r="5.6" opacity=".42"/></svg>地壳</button>
+    <button data-layer="2"><svg viewBox="0 0 26 26"><circle cx="13" cy="13" r="10" opacity=".58"/><circle cx="13" cy="13" r="6.9" stroke-width="4"/></svg>地幔</button>
+    <button data-layer="3"><svg viewBox="0 0 26 26"><circle cx="13" cy="13" r="10" opacity=".58"/><circle cx="13" cy="13" r="5" stroke-width="3.4"/></svg>外核</button>
+    <button data-layer="4"><svg viewBox="0 0 26 26"><circle cx="13" cy="13" r="10" opacity=".58"/><circle cx="13" cy="13" r="3.7" fill="currentColor"/></svg>内核</button>
+   </nav>
+   <div class="slider"><label for="range">拆解</label><input id="range" type="range" min="0" max="100" step="1" value="52" aria-label="地球拆解程度"><output for="range" id="percent">52%</output></div>
+   <button id="dive"><svg viewBox="0 0 26 26"><circle cx="13" cy="13" r="3.2" fill="currentColor"/><circle cx="13" cy="13" r="6.7"/><path d="M2 13a11 11 0 0 1 11-11M24 13a11 11 0 0 1-11 11"/></svg><span>潜入地核</span></button>
+  </div>
+  <div id="note">结构示意 · 厚度、色彩与运动均有夸张</div>
+  <div id="loading">正在展开地球剖面…</div>
+  <div id="error" hidden>地球模型未能载入，请用开启 WebGL 2 的现代浏览器打开。</div>
+  <div id="pointer" aria-hidden="true"><i></i></div>
+</main>
+<dialog id="help" aria-labelledby="helpTitle">
+ <div class="dialogTop"><h2 id="helpTitle">观察指南</h2><button aria-label="关闭" id="close"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19"/></svg></button></div>
+ <p><b>左右拖动</b>地球或滑杆，先切开再分离各层。<b>上下拖动</b>改变朝向，点底部层名查看数据。选择「潜入地核」后，可以拖动环顾四周。</p>
+ <p>聚焦模型后，方向键也能操作。空格暂停运动，Esc 返回，R 重置。系统开启减弱动态效果时，自动旋转默认关闭。</p>
+ <p>地球内部配色用于区分物质与层次，不代表现场照片或实时热成像。地壳、内核大小和间距经过放大；流线为液态金属运动的艺术示意。</p>
+ <h3>科学资料</h3>
+ <p class="refs"><a href="https://science.nasa.gov/earth/facts/" target="_blank" rel="noopener">NASA · 地球事实</a>　<a href="https://www.usgs.gov/faqs/are-tectonic-plates-floating-magma" target="_blank" rel="noopener">USGS · 地幔</a>　<a href="https://pubs.usgs.gov/gip/interior/index.html" target="_blank" rel="noopener">USGS · 地球内部</a></p>
+ <h3>地表与云层影像</h3>
+ <p class="refs">NASA Earth Observatory<br><a href="https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/base-topography-bathymetry/" target="_blank" rel="noopener">Blue Marble 2004</a>　<a href="https://science.nasa.gov/earth/earth-observatory/earth-at-night/maps/" target="_blank" rel="noopener">Black Marble 2016</a>　<a href="https://science.nasa.gov/earth/earth-observatory/the-blue-marble-true-color-global-imagery-at-1km-resolution/" target="_blank" rel="noopener">Clouds 2002</a></p>
+</dialog>
+<!-- @@LICENSE@@ -->
+<script>/*THREE*/</script><script>/*JS*/</script>
+</body></html>

@@ -1,0 +1,23 @@
+{
+  "name": "strata-planet-lab",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Deterministic WebGL2 / Three / FFmpeg rendered studies",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node src/build.mjs",
+    "render": "node src/pipeline.mjs render",
+    "assemble": "node src/pipeline.mjs assemble",
+    "verify": "node src/pipeline.mjs verify",
+    "movie": "node src/pipeline.mjs all",
+    "pilot": "node src/pilot.mjs",
+    "interactions": "node src/interaction.mjs"
+  },
+  "dependencies": {
+    "three": "0.160.1",
+    "playwright": "1.62.1"
+  }
+}
