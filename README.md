@@ -1,5 +1,97 @@
 # AI视频
 
-[浏览视频原片](https://github.com/hcycyxx/AI-video/releases)
+[![版本 v2026.12.12](https://img.shields.io/badge/release-v2026.12.12-126c85)](https://github.com/hcycyxx/AI-video/releases/tag/v2026.12.12)
+[![MP4 原片](https://img.shields.io/badge/video-MP4-4d52b4)](https://github.com/hcycyxx/AI-video/releases)
+[![WebGL 互动场景](https://img.shields.io/badge/interactive-WebGL-037765)](bottle-ocean-60fps/)
 
-作品按版本归档。MP4 放在 Releases 的 **Assets** 中，点击片名即可下载；GitHub 自动打包的 Source code 不包含视频。
+一艘帆船能在玻璃瓶里遇上多大的风暴？鼠标还没按下，电脑为什么已经响起了三秒后的那声“咔哒”？
+
+这里收录了我和 AI 一起做的短片与动画。你可以直接看成片，也可以打开工程，改一段运镜、挪一盏灯，或者让声音比画面再早一秒。
+
+**[下载《瓶中沧海》· 60 秒](https://github.com/hcycyxx/AI-video/releases/download/v2026.12.12/bottle-ocean-60fps.mp4)**　·　[全部原片](https://github.com/hcycyxx/AI-video/releases/tag/v2026.12.12)　·　[下载工程与中文说明](https://github.com/hcycyxx/AI-video/archive/refs/heads/main.zip)　·　[更新记录](CHANGELOG.md)
+
+## 镜头预览
+
+[![《瓶中沧海》：一艘红帆船沿着灯塔所在的小岛航行，瓶底的宝箱透出金光](docs/images/sea-wide.jpg)](bottle-ocean-60fps/)
+
+《瓶中沧海》· 第 3.4 秒。下载并解压工程，用 Chrome 打开 [bottle-ocean.html](bottle-ocean-60fps/bottle-ocean.html)，拖动环视，滚轮缩放，按住 **空格** 就能掀起风暴。
+
+| [![《逆光》：太阳从永夜城的楼宇间升起，光落在水面上](docs/images/first-light.jpg)](backlight/) | [![《逗号后面》：小雨滴站在宫商角徵羽五个音管上](docs/images/comma-map.jpg)](after-the-comma/) |
+| :--- | :--- |
+| **逆光** · 把日出送到一座永夜城 | **逗号后面** · 把雨声编成歌 |
+| [![《折一盏光》：木桌上的折纸灯展开，照亮旁边的书](docs/images/fold-lamp.jpg)](fold-a-light-r3/) | [![《我电脑里的声音，比现实早了三秒》：虚构桌面上的声音测试窗口](docs/images/three-seconds-early.jpg)](three-seconds-early/) |
+| **折一盏光** · 看光从纸缝里透出来 | **我电脑里的声音，比现实早了三秒** · 戴上耳机，留意那三声轻敲 |
+
+以上均为成片截帧。点击画面可查看对应工程。
+
+## 片单与下载
+
+每行对应一份工程。《瓶中沧海》保留了初版和 60 帧版，方便对照镜头与交互的变化。标记为“待上传”的作品可先查看工程。
+
+| 作品与源码 | 时长 | 画面 | 原片下载 |
+| :--- | ---: | :--- | :--- |
+| [瓶中沧海 · 60 帧版](bottle-ocean-60fps/) | 1:00 | 1920×1080 · 60 fps | [MP4 · 140.2 MiB](https://github.com/hcycyxx/AI-video/releases/download/v2026.12.12/bottle-ocean-60fps.mp4) |
+| [事件视界之外 · Beyond the Event Horizon](beyond-the-event-horizon/) | 3:02 | 1920×1080 · 60 fps¹ | 待上传 |
+| [逆光](backlight/) | 2:00 | 1920×1080 · 60 fps | 待上传 |
+| [如果有一天，AI 不再等待人类下达指令](ai-future/) | 3:10 | 1920×1080 · 60 fps | [MP4 · 231.5 MiB](https://github.com/hcycyxx/AI-video/releases/download/v2026.12.12/GPT63_Astra_AI_Future.mp4) |
+| [逗号后面](after-the-comma/) | 2:00 | 1920×1080 · 24 fps | [MP4 · 64.6 MiB](https://github.com/hcycyxx/AI-video/releases/download/v2026.12.12/After-the-Comma.mp4) |
+| [折一盏光 · R3](fold-a-light-r3/) | 0:18 | 1920×1080 · 30 fps | [MP4 · 14.7 MiB](https://github.com/hcycyxx/AI-video/releases/download/v2026.12.12/Fold-a-Light-R3.mp4) |
+| [鹈鹕骑自行车](pelican-coastal-ride/) | 0:09 | 1440×1080 · 30 fps | [MP4 · 4.0 MiB](https://github.com/hcycyxx/AI-video/releases/download/v2026.12.12/Pelican-coastal-ride-9s.mp4) |
+| [我电脑里的声音，比现实早了三秒](three-seconds-early/) | 0:37.5 | 1920×1080 · 约 30 fps | [MP4 · 37.3 MiB](https://github.com/hcycyxx/AI-video/releases/download/v2026.12.12/Three-Seconds-Early.mp4) |
+| [凌晨 3 点 14，我电脑里多了一段明天的录屏](tomorrow-0314/) | 0:29 | 1280×720 · 30 fps | [MP4 · 3.2 MiB](https://github.com/hcycyxx/AI-video/releases/download/v2026.12.12/Tomorrow-0314.mp4) |
+| [透明胶带拍出了 X 光片](tape-x-rays/) | 0:58 | 1920×1080 · 24 fps | [MP4 · 7.8 MiB](https://github.com/hcycyxx/AI-video/releases/download/v2026.12.12/Tape-X-Rays.mp4) |
+| [洗衣机到底把另一只袜子送哪儿了](the-missing-sock/) | 0:19 | 1280×720 · 24 fps | [MP4 · 4.9 MiB](https://github.com/hcycyxx/AI-video/releases/download/v2026.12.12/The-Missing-Sock.mp4) |
+| [瓶中沧海 · 初版](bottle-ocean-original/) | 0:21 | 1920×1080 · 24 fps | [MP4 · 24.6 MiB](https://github.com/hcycyxx/AI-video/releases/download/v2026.12.12/bottle-ocean-original.mp4) |
+
+¹ 《事件视界之外》的制作规格取自该片的工程说明。
+
+原片在 [GitHub Releases](https://github.com/hcycyxx/AI-video/releases/tag/v2026.12.12) 的 **Assets** 里单独下载。想确认文件完整，可用 PowerShell 运行 `Get-FileHash .\bottle-ocean-60fps.mp4 -Algorithm SHA256`，与 [SHA-256 清单](docs/SHA256SUMS.txt) 对照。
+
+## 从哪里开始改
+
+- **想玩互动动画**：先试 [瓶中沧海](bottle-ocean-60fps/) 或 [鹈鹕骑自行车](pelican-coastal-ride/)。在本地浏览器打开对应 HTML 即可。想改电影里的镜头，再看 [镜头脚本](bottle-ocean-60fps/cinema/cam.cjs)。
+- **想做科幻镜头**：在 [事件视界之外](beyond-the-event-horizon/) 里，从 [剪辑时间表](beyond-the-event-horizon/edit/cut-list.tsv) 找到镜头，再对照 [C++ 渲染器](beyond-the-event-horizon/tools/movie.cpp) 理解星光如何弯曲。要修改飞船造型才需要 Blender。
+- **想试声画错位**：看 [三秒](three-seconds-early/) 里的帧号表，找到前后两组敲击相隔的 90 帧，再进 [render.py](three-seconds-early/render.py) 改时间。
+- **想做讲解动画**：打开 [透明胶带](tape-x-rays/) 的 [React 场景](tape-x-rays/index.jsx)，对照 [配音时间轴](tape-x-rays/public/timeline.json) 调整镜头和字幕。
+
+### 下载与重建
+
+**只看视频**：使用支持 MP4 的播放器即可，无需安装开发工具。
+
+**想改工程**：下载上面的工程包，或执行：
+
+```bash
+git clone https://github.com/hcycyxx/AI-video.git
+cd AI-video
+```
+
+进入单部影片的目录，先读它的 README。各片独立构建，没有统一安装程序。
+
+| 工程类型 | 先准备什么 |
+| :--- | :--- |
+| 互动 HTML | 支持 WebGL 的现代浏览器；若画面空白，先检查硬件加速与浏览器控制台 |
+| Remotion 动画 | Node.js 20+、npm、FFmpeg；按片内说明先把 FLAC 解码为 WAV |
+| 程序化短片 | 多数使用 Linux 或 Windows 的 WSL2、Python 3、FFmpeg；部分还要 C++17、OpenMP 或特定字体 |
+| 《折一盏光》 | Node.js 24、Chromium、Python 3 和 FFmpeg，具体命令见 [构建说明](fold-a-light-r3/) |
+
+<details>
+<summary>更新、清理与复现限制</summary>
+
+- 在干净的 Git 工作区执行 `git pull --ff-only` 更新；下载 ZIP 的读者可重新解压到新目录，保留自己的改动。
+- 部分脚本会复用分段或写入同名文件，请用新副本渲染。清理时只需移除该副本与对应输出目录，保留自己编辑的素材。
+- 《瓶中沧海》初版与《鹈鹕骑自行车》保留了独立 HTML，未附当时录制 MP4 的外部工具。其他工程的重建步骤、依赖与声音处理以各自说明为准。
+- 字体、驱动、浏览器和编码器版本会影响成片。校验清单用于核对下载的原片，不要求本地重渲染的文件逐字节相同。
+- 短片中的科幻情节、角色与虚构界面用于叙事，非官方产品演示。使用第三方组件及素材前，请查阅对应目录的署名、许可与依赖条款。
+
+</details>
+
+<!-- jack-white-rice-support:start -->
+## 请大肥鱼吃大白饭 🍚
+
+如果这个项目帮到了你，欢迎请大肥鱼吃一碗大白饭。自愿投喂，量力而行，感谢支持！
+
+<p>
+  <a href="assets/support/alipay-jack-v1.jpg"><img src="assets/support/alipay-jack-v1.jpg" alt="Jack 的支付宝收款码：请大肥鱼吃大白饭" height="320"></a>
+  <a href="assets/support/rice-meme-v1.png"><img src="assets/support/rice-meme-v1.png" alt="大肥鱼端碗表情包：饭呢？" height="320"></a>
+</p>
+<!-- jack-white-rice-support:end -->
