@@ -26,12 +26,12 @@
 
 ## 片单与下载
 
-每行对应一份工程。《瓶中沧海》保留了初版和 60 帧版，方便对照镜头与交互的变化。标记为“待上传”的作品可先查看工程。
+每行对应一份工程。《瓶中沧海》保留了初版和 60 帧版，方便对照镜头与交互的变化。
 
 | 作品与源码 | 时长 | 画面 | 原片下载 |
 | :--- | ---: | :--- | :--- |
 | [瓶中沧海 · 60 帧版](bottle-ocean-60fps/) | 1:00 | 1920×1080 · 60 fps | [MP4 · 140.2 MiB](https://github.com/hcycyxx/AI-video/releases/download/v2026.12.12/bottle-ocean-60fps.mp4) |
-| [事件视界之外 · Beyond the Event Horizon](beyond-the-event-horizon/) | 3:02 | 1920×1080 · 60 fps¹ | 待上传 |
+| [事件视界之外 · Beyond the Event Horizon](beyond-the-event-horizon/) | 3:02 | 1920×1080 · 60 fps | [MP4 · 376.9 MiB](https://github.com/hcycyxx/AI-video/releases/download/v2026.12.12/BEYOND_THE_EVENT_HORIZON.mp4) |
 | [逆光](backlight/) | 2:00 | 1920×1080 · 60 fps | [MP4 · 167.4 MiB](https://github.com/hcycyxx/AI-video/releases/download/v2026.12.12/Astra-Backlight-1080p60.mp4) |
 | [如果有一天，AI 不再等待人类下达指令](ai-future/) | 3:10 | 1920×1080 · 60 fps | [MP4 · 231.5 MiB](https://github.com/hcycyxx/AI-video/releases/download/v2026.12.12/GPT63_Astra_AI_Future.mp4) |
 | [逗号后面](after-the-comma/) | 2:00 | 1920×1080 · 24 fps | [MP4 · 64.6 MiB](https://github.com/hcycyxx/AI-video/releases/download/v2026.12.12/After-the-Comma.mp4) |
@@ -42,8 +42,6 @@
 | [透明胶带拍出了 X 光片](tape-x-rays/) | 0:58 | 1920×1080 · 24 fps | [MP4 · 7.8 MiB](https://github.com/hcycyxx/AI-video/releases/download/v2026.12.12/Tape-X-Rays.mp4) |
 | [洗衣机到底把另一只袜子送哪儿了](the-missing-sock/) | 0:19 | 1280×720 · 24 fps | [MP4 · 4.9 MiB](https://github.com/hcycyxx/AI-video/releases/download/v2026.12.12/The-Missing-Sock.mp4) |
 | [瓶中沧海 · 初版](bottle-ocean-original/) | 0:21 | 1920×1080 · 24 fps | [MP4 · 24.6 MiB](https://github.com/hcycyxx/AI-video/releases/download/v2026.12.12/bottle-ocean-original.mp4) |
-
-¹ 《事件视界之外》的制作规格取自该片的工程说明。
 
 原片在 [GitHub Releases](https://github.com/hcycyxx/AI-video/releases/tag/v2026.12.12) 的 **Assets** 里单独下载。想确认文件完整，可用 PowerShell 运行 `Get-FileHash .\bottle-ocean-60fps.mp4 -Algorithm SHA256`，与 [SHA-256 清单](docs/SHA256SUMS.txt) 对照。
 
