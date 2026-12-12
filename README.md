@@ -32,7 +32,7 @@
 | :--- | ---: | :--- | :--- |
 | [瓶中沧海 · 60 帧版](bottle-ocean-60fps/) | 1:00 | 1920×1080 · 60 fps | [MP4 · 140.2 MiB](https://github.com/hcycyxx/AI-video/releases/download/v2026.12.12/bottle-ocean-60fps.mp4) |
 | [事件视界之外 · Beyond the Event Horizon](beyond-the-event-horizon/) | 3:02 | 1920×1080 · 60 fps¹ | 待上传 |
-| [逆光](backlight/) | 2:00 | 1920×1080 · 60 fps | 待上传 |
+| [逆光](backlight/) | 2:00 | 1920×1080 · 60 fps | [MP4 · 167.4 MiB](https://github.com/hcycyxx/AI-video/releases/download/v2026.12.12/Astra-Backlight-1080p60.mp4) |
 | [如果有一天，AI 不再等待人类下达指令](ai-future/) | 3:10 | 1920×1080 · 60 fps | [MP4 · 231.5 MiB](https://github.com/hcycyxx/AI-video/releases/download/v2026.12.12/GPT63_Astra_AI_Future.mp4) |
 | [逗号后面](after-the-comma/) | 2:00 | 1920×1080 · 24 fps | [MP4 · 64.6 MiB](https://github.com/hcycyxx/AI-video/releases/download/v2026.12.12/After-the-Comma.mp4) |
 | [折一盏光 · R3](fold-a-light-r3/) | 0:18 | 1920×1080 · 30 fps | [MP4 · 14.7 MiB](https://github.com/hcycyxx/AI-video/releases/download/v2026.12.12/Fold-a-Light-R3.mp4) |
