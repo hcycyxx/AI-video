@@ -3,7 +3,7 @@
 ## [v2026.12.12.3](https://github.com/hcycyxx/AI-video/releases/tag/v2026.12.12.3) · 2026-12-12
 
 - 《鹈鹕飞车手：超越时间》：Pip 骑山地车冲过海面、月球和黑洞。附 Three.js 场景、GLSL、地球贴图生成脚本、离线播放器构建方法与原创配乐《Stars Under My Wheels》。
-- 《GPT-6.3 Astra · Beyond Imagination》：一段波形变成展翅的鸟。附 C++17 渲染器、原创配乐《Rémiges》的合成脚本、中文字幕与字形遮罩。
+- 《超越想象 · GPT-6.3 Astra》：一段波形变成展翅的鸟。附 C++17 渲染器、原创配乐《Rémiges》的合成脚本、中文字幕与字形遮罩。
 - 两部均为 60 秒、1920×1080、60 fps。原片与精简源码各自打包，附件校验值列在 docs/SHA256SUMS.txt。
 
 ## [v2026.12.12.2](https://github.com/hcycyxx/AI-video/releases/tag/v2026.12.12.2) · 2026-12-12

@@ -23,8 +23,8 @@
 | **折一盏光** · 看光从纸缝里透出来 | **我电脑里的声音，比现实早了三秒** · 戴上耳机，留意那三声轻敲 |
 | [![《模拟世界》：红灯亮起，一把鲜红的伞出现在雨天的街口](docs/images/the-simulation.jpg)](the-simulation/) | [![《星球解剖台》：地球分为地壳、地幔、外核和内核](docs/images/strata-planet-lab.jpg)](strata-planet-lab/) |
 | **模拟世界** · 一把红伞从你面前经过，你能数清是第几次吗？ | **星球解剖台** · 拖开地球，看看炽热的内核 |
-| [![《鹈鹕飞车手：超越时间》：红头盔的 Pip 骑着青色山地车冲向黑洞](docs/images/pip-overtake.jpg)](pip-overtake/) | [![《Beyond Imagination》：金青色的鸟向朝阳展翅，掠过山间湖面](docs/images/beyond-imagination.jpg)](beyond-imagination/) |
-| **鹈鹕飞车手：超越时间** · 穿过黑洞，能赶在出发前回家吗？ | **Beyond Imagination** · 给一条线装上翅膀，它会飞向哪里？ |
+| [![《鹈鹕飞车手：超越时间》：红头盔的 Pip 骑着青色山地车冲向黑洞](docs/images/pip-overtake.jpg)](pip-overtake/) | [![《超越想象》：金青色的鸟向朝阳展翅，掠过山间湖面](docs/images/beyond-imagination.jpg)](beyond-imagination/) |
+| **鹈鹕飞车手：超越时间** · 穿过黑洞，能赶在出发前回家吗？ | **超越想象** · 给一条线装上翅膀，它会飞向哪里？ |
 
 以上均为成片截帧。点击画面可查看对应工程。
 
@@ -35,7 +35,7 @@
 | 作品与源码 | 时长 | 画面 | 原片下载 |
 | :--- | ---: | :--- | :--- |
 | [鹈鹕飞车手：超越时间 · PIP Overtake](pip-overtake/) | 1:00 | 1920×1080 · 60 fps | [MP4 · 271.1 MiB](https://github.com/hcycyxx/AI-video/releases/download/v2026.12.12.3/pip-overtake-v2026.12.12.3-1080p60.mp4) |
-| [GPT-6.3 Astra · Beyond Imagination](beyond-imagination/) | 1:00 | 1920×1080 · 60 fps | [MP4 · 159.5 MiB](https://github.com/hcycyxx/AI-video/releases/download/v2026.12.12.3/beyond-imagination-v2026.12.12.3-1080p60.mp4) |
+| [超越想象 · GPT-6.3 Astra](beyond-imagination/) | 1:00 | 1920×1080 · 60 fps | [MP4 · 159.5 MiB](https://github.com/hcycyxx/AI-video/releases/download/v2026.12.12.3/beyond-imagination-v2026.12.12.3-1080p60.mp4) |
 | [模拟世界 · The Simulation](the-simulation/) | 8:00 | 1920×1080 · 60 fps | [MP4 · 327.8 MiB](https://github.com/hcycyxx/AI-video/releases/download/v2026.12.12.2/the-simulation-v2026.12.12.2-1080p60.mp4) |
 | [星球解剖台 · STRATA](strata-planet-lab/) | 1:00 | 1920×1080 · 60 fps | [MP4 · 64.9 MiB](https://github.com/hcycyxx/AI-video/releases/download/v2026.12.12.2/strata-planet-lab-v2026.12.12.2-1080p60.mp4) |
 | [瓶中沧海 · 60 帧版](bottle-ocean-60fps/) | 1:00 | 1920×1080 · 60 fps | [MP4 · 140.2 MiB](https://github.com/hcycyxx/AI-video/releases/download/v2026.12.12/bottle-ocean-60fps.mp4) |
@@ -56,7 +56,7 @@
 ## 从哪里开始改
 
 - **想让车手闯进黑洞**：下载[鹈鹕飞车手工程](https://github.com/hcycyxx/AI-video/releases/download/v2026.12.12.3/pip-overtake-v2026.12.12.3-source.zip)，先从[飞行轨迹](pip-overtake/src/trajectory.js)改镜头，再看[引力透镜](pip-overtake/src/hole.glsl)如何把吸积盘的背面映到黑洞上方。第一次构建先按说明生成贴图。
-- **想让线条长出羽毛**：打开 [Beyond Imagination 工程](https://github.com/hcycyxx/AI-video/releases/download/v2026.12.12.3/beyond-imagination-v2026.12.12.3-source.zip)，在[飞行动画](beyond-imagination/flight.cpp)里找出振翅的节奏，再对照[音乐脚本](beyond-imagination/score.py)听翅膀掠过的声音。
+- **想让线条长出羽毛**：打开 [超越想象工程](https://github.com/hcycyxx/AI-video/releases/download/v2026.12.12.3/beyond-imagination-v2026.12.12.3-source.zip)，在[飞行动画](beyond-imagination/flight.cpp)里找出振翅的节奏，再对照[音乐脚本](beyond-imagination/score.py)听翅膀掠过的声音。
 - **想拆开地球**：下载并解压 [星球解剖台工程](https://github.com/hcycyxx/AI-video/releases/download/v2026.12.12.2/strata-planet-lab-v2026.12.12.2-source.zip)，用 Chrome 或 Edge 打开 STRATA_PLANET_LAB.html，向右拖动地球。看 [剖面着色器](strata-planet-lab/src/glsl/slice.glsl) 如何绘制四层结构。地表、云和夜光来自 [NASA Earth Observatory，详见署名](strata-planet-lab/SOURCES.md)。
 - **想改电影节奏**：从 [模拟世界工程](https://github.com/hcycyxx/AI-video/releases/download/v2026.12.12.2/the-simulation-v2026.12.12.2-source.zip) 的 [镜头时间线](the-simulation/scripts/shots.h) 和 [配乐脚本](the-simulation/scripts/score.py) 入手。片中的思想实验不是我们生活在模拟中的证据。
 - **想玩互动动画**：先试 [瓶中沧海](bottle-ocean-60fps/) 或 [鹈鹕骑自行车](pelican-coastal-ride/)。在本地浏览器打开对应 HTML 即可。想改电影里的镜头，再看 [镜头脚本](bottle-ocean-60fps/cinema/cam.cjs)。
