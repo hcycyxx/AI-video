@@ -1,0 +1,18 @@
+{
+  "dependencies": {
+    "@remotion/cli": "^4.0.548",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "^4.0.548"
+  },
+  "devDependencies": {
+    "@sparticuz/chromium": "158.0.0"
+  },
+  "name": "tape-xray-remotion",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "studio": "remotion studio index.jsx",
+    "render": "remotion render index.jsx TapeXray tape-xray.mp4 --codec=h264 --concurrency=4"
+  }
+}

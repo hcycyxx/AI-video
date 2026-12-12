@@ -1,0 +1,9 @@
+frame,seconds,event,source
+0,0,studio air,03-air
+6,0.20,mic paper ridge,01-paper
+74,2.47,flex sliding from near-left,01-paper
+180,6.000,finger/hinge mechanical catch,02-light
+181,6.02,body resonance onset,02-light
+306,10.20,hero room opens,03-air
+438,14.6,type held / resonance in tail,03-air
+540,18,end,all

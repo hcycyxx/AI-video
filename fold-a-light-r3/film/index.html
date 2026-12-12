@@ -1,0 +1,7 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><style>*{margin:0;padding:0}html,body,#stage{width:1920px;height:1080px;background:#151511;overflow:hidden}canvas,#title{position:absolute;inset:0;width:1920px;height:1080px}#title{opacity:0}</style><body><main id="stage" data-composition-id="FoldLight" data-start="0" data-duration="18.000000000000" data-width="1920" data-height="1080" data-no-timeline><canvas id="c" width="1920" height="1080"></canvas><img id="title" src="title.png" alt="折一盏光 灯具概念设计"></main><script src="gsap.min.js"></script><script src="asset.js"></script><script src="book-asset.js"></script><script src="scene.js"></script><script>
+const draw=foldLight.init(c), state={time:0.000000000000,reveal:0};
+const tl=gsap.timeline({paused:true}).to(state,{time:18.000000000000,duration:18.000000000000,ease:'none'},0);
+tl.fromTo(state,{reveal:0},{reveal:1,duration:.83,ease:"sine.inOut"},14.6);
+function renderAt(local){tl.totalTime(local,true);draw(state.time,'B');const text=document.querySelector('#title');if(text)text.style.opacity=state.reveal;}
+addEventListener('hf-seek', e=>renderAt(e.detail.time));renderAt(0);
+</script></body></html>
