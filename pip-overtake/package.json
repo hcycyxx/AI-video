@@ -1,0 +1,13 @@
+{
+  "name": "pip-overtake",
+  "version": "1.0.0",
+  "description": "Original 60 Hz film Overtake, with bundled Three.js r160 and standalone WebGL2 player.",
+  "private": true,
+  "devDependencies": {"playwright":"1.62.1"},
+  "scripts": {
+    "layout":"node layout.cjs",
+    "film":"bash make.sh",
+    "check:editor":"node checkhtml.cjs",
+    "check:film":"node playcheck.cjs"
+  }
+}
