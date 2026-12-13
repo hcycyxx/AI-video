@@ -1,0 +1,250 @@
+{
+  "size": 496802712,
+  "width": 1920,
+  "height": 1080,
+  "fps": "60/1",
+  "frames": 7200,
+  "duration": 120.0,
+  "codec": "h264",
+  "pixel_type": "yuv420p",
+  "color": "bt709",
+  "audio": "AAC, 48 kHz, stereo",
+  "master": "PCM 24-bit, 48 kHz, stereo",
+  "wav_size": 34560120,
+  "video_sha256": "b958d3a5bd5193d595f59b3edfcdaff7031d2f40e7fa0cdfe310a209a837b53e",
+  "master_sha256": "8dc0f0106de2016f1295f17437f49b6d08f756006b6a99afcf2259546161b5f3",
+  "score_events": 3641,
+  "story_cues": {
+    "32": {
+      "frame": 1920,
+      "sample": 1536000,
+      "event_count": 12
+    },
+    "80": {
+      "frame": 4800,
+      "sample": 3840000,
+      "event_count": 12
+    },
+    "96": {
+      "frame": 5760,
+      "sample": 4608000,
+      "event_count": 12
+    }
+  },
+  "sound_check": {
+    "samples_per_channel": 5760000,
+    "cue_alignment": {
+      "0": {
+        "wav_to_aac_lag_samples": 0,
+        "correlation": 0.999038
+      },
+      "16": {
+        "wav_to_aac_lag_samples": 0,
+        "correlation": 0.999425
+      },
+      "32": {
+        "wav_to_aac_lag_samples": 0,
+        "correlation": 0.998784
+      },
+      "56": {
+        "wav_to_aac_lag_samples": 0,
+        "correlation": 0.999121
+      },
+      "80": {
+        "wav_to_aac_lag_samples": 0,
+        "correlation": 0.998835
+      },
+      "96": {
+        "wav_to_aac_lag_samples": 0,
+        "correlation": 0.998662
+      },
+      "112": {
+        "wav_to_aac_lag_samples": 0,
+        "correlation": 0.999147
+      },
+      "116": {
+        "wav_to_aac_lag_samples": 0,
+        "correlation": 0.999844
+      }
+    },
+    "peak_dBFS": -1.79,
+    "last_10ms_peak_dBFS": -152.83,
+    "quietest_second_rms_dBFS": -60.64,
+    "loudest_second_rms_dBFS": -12.11,
+    "minimum_1second_WAV_AAC_correlation": 0.993485,
+    "master": {
+      "LUFS": -13.5,
+      "LRA_LU": 6.8,
+      "true_peak_dBTP": -1.8
+    },
+    "movie": {
+      "LUFS": -13.5,
+      "LRA_LU": 6.8,
+      "true_peak_dBTP": -1.7
+    }
+  },
+  "image_check": {
+    "full_decode_ok": true,
+    "decoded_native_frames": 7200,
+    "continuous_pts": true,
+    "frame_step": 1000,
+    "adjacent_duplicate_checksums": [],
+    "near_black_frames": [
+      4754,
+      4755,
+      4756,
+      4757,
+      4758,
+      4759,
+      4760,
+      4761,
+      4762,
+      4763,
+      4764,
+      4765,
+      4766,
+      7192,
+      7193,
+      7194,
+      7195,
+      7196,
+      7197,
+      7198,
+      7199
+    ],
+    "minimum_luma": 3.09,
+    "maximum_luma": 234.3,
+    "top10_frame_changes_away_from_edits": [
+      [
+        12.945,
+        217
+      ],
+      [
+        11.419,
+        218
+      ],
+      [
+        11.399,
+        216
+      ],
+      [
+        10.565,
+        215
+      ],
+      [
+        9.587,
+        1837
+      ],
+      [
+        9.365,
+        1836
+      ],
+      [
+        9.2,
+        1838
+      ],
+      [
+        8.633,
+        1835
+      ],
+      [
+        8.389,
+        1839
+      ],
+      [
+        7.35,
+        214
+      ]
+    ],
+    "top_frame_changes_near_edits": [
+      [
+        90.108,
+        2880
+      ],
+      [
+        73.769,
+        2400
+      ],
+      [
+        66.508,
+        720
+      ],
+      [
+        62.056,
+        6240
+      ],
+      [
+        61.327,
+        2640
+      ],
+      [
+        60.332,
+        6720
+      ]
+    ],
+    "continuous_segment_boundaries": [
+      [
+        1200,
+        1.782
+      ],
+      [
+        1680,
+        1.836
+      ],
+      [
+        2160,
+        3.616
+      ],
+      [
+        3120,
+        2.174
+      ],
+      [
+        3600,
+        0.776
+      ],
+      [
+        4080,
+        0.98
+      ],
+      [
+        4560,
+        0.907
+      ],
+      [
+        5040,
+        1.323
+      ],
+      [
+        5520,
+        2.38
+      ],
+      [
+        6000,
+        3.405
+      ],
+      [
+        6480,
+        1.384
+      ]
+    ],
+    "cue_luma": {
+      "32": [
+        57.29,
+        222.27,
+        103.1
+      ],
+      "80": [
+        7.6,
+        234.3,
+        98.28
+      ],
+      "96": [
+        84.89,
+        216.0,
+        88.18
+      ]
+    },
+    "quiet_section": 7.08
+  }
+}

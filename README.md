@@ -1,6 +1,6 @@
 # AI视频
 
-[![版本 v2026.12.12.3](https://img.shields.io/badge/release-v2026.12.12.3-126c85)](https://github.com/hcycyxx/AI-video/releases/tag/v2026.12.12.3)
+[![版本 v2026.12.13](https://img.shields.io/badge/release-v2026.12.13-126c85)](https://github.com/hcycyxx/AI-video/releases/tag/v2026.12.13)
 [![MP4 原片](https://img.shields.io/badge/video-MP4-4d52b4)](https://github.com/hcycyxx/AI-video/releases)
 [![WebGL 互动场景](https://img.shields.io/badge/interactive-WebGL-037765)](bottle-ocean-60fps/)
 
@@ -26,6 +26,10 @@
 | [![《鹈鹕飞车手：超越时间》：红头盔的 Pip 骑着青色山地车冲向黑洞](docs/images/pip-overtake.jpg)](pip-overtake/) | [![《超越想象》：金青色的鸟向朝阳展翅，掠过山间湖面](docs/images/beyond-imagination.jpg)](beyond-imagination/) |
 | **鹈鹕飞车手：超越时间** · 穿过黑洞，能赶在出发前回家吗？ | **超越想象** · 给一条线装上翅膀，它会飞向哪里？ |
 
+[![《倒悬海》：满月前，五头鲸游过两片海之间的提灯人](docs/images/the-sea-above.jpg)](the-sea-above/)
+
+**倒悬海** · 先听那三颗水滴。第一遍，鲸跃出水面；第二遍，另一片海在头顶亮起来。GPT-6.3 Astra · Max 制作。
+
 以上均为成片截帧。点击画面可查看对应工程。
 
 ## 片单与下载
@@ -34,6 +38,7 @@
 
 | 作品与源码 | 时长 | 画面 | 原片下载 |
 | :--- | ---: | :--- | :--- |
+| [倒悬海 · The Sea Above](the-sea-above/) | 2:00 | 1920×1080 · 60 fps | [MP4 · 473.8 MiB](https://github.com/hcycyxx/AI-video/releases/download/v2026.12.13/the-sea-above-v2026.12.13-1080p60.mp4) · [WAV · 33.0 MiB](https://github.com/hcycyxx/AI-video/releases/download/v2026.12.13/the-sea-above-v2026.12.13-master-48k24.wav) · [工程与 MIDI](https://github.com/hcycyxx/AI-video/releases/download/v2026.12.13/the-sea-above-v2026.12.13-source.zip) |
 | [鹈鹕飞车手：超越时间 · PIP Overtake](pip-overtake/) | 1:00 | 1920×1080 · 60 fps | [MP4 · 271.1 MiB](https://github.com/hcycyxx/AI-video/releases/download/v2026.12.12.3/pip-overtake-v2026.12.12.3-1080p60.mp4) |
 | [超越想象 · GPT-6.3 Astra](beyond-imagination/) | 1:00 | 1920×1080 · 60 fps | [MP4 · 159.5 MiB](https://github.com/hcycyxx/AI-video/releases/download/v2026.12.12.3/beyond-imagination-v2026.12.12.3-1080p60.mp4) |
 | [模拟世界 · The Simulation](the-simulation/) | 8:00 | 1920×1080 · 60 fps | [MP4 · 327.8 MiB](https://github.com/hcycyxx/AI-video/releases/download/v2026.12.12.2/the-simulation-v2026.12.12.2-1080p60.mp4) |

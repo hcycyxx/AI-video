@@ -1,5 +1,10 @@
 # 更新记录
 
+## [v2026.12.13](https://github.com/hcycyxx/AI-video/releases/tag/v2026.12.13) · 2026-12-13
+
+- 新增《倒悬海》原创无词曲与动画，由 GPT-6.3 Astra · Max 制作。四个音贯穿 60 小节，鲸群的动作和配乐共用一张事件谱。
+- 提供 2 分钟 1080p60 原片、48 kHz / 24 位立体声 WAV 母带、分轨 MIDI 及 Python / C++17 源码。分镜和构建步骤见[作品说明](the-sea-above/)。
+
 ## [v2026.12.12.3](https://github.com/hcycyxx/AI-video/releases/tag/v2026.12.12.3) · 2026-12-12
 
 - 《鹈鹕飞车手：超越时间》：Pip 骑山地车冲过海面、月球和黑洞。附 Three.js 场景、GLSL、地球贴图生成脚本、离线播放器构建方法与原创配乐《Stars Under My Wheels》。
