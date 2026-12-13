@@ -1,0 +1,6 @@
+__pycache__/
+frames/
+*.mov
+*.wav
+*.mp4
+*.opus

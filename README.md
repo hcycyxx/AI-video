@@ -1,6 +1,6 @@
 # AI视频
 
-[![版本 v2026.12.13.1](https://img.shields.io/badge/release-v2026.12.13.1-126c85)](https://github.com/hcycyxx/AI-video/releases/tag/v2026.12.13.1)
+[![版本 v2026.12.13.2](https://img.shields.io/badge/release-v2026.12.13.2-126c85)](https://github.com/hcycyxx/AI-video/releases/tag/v2026.12.13.2)
 [![MP4 原片](https://img.shields.io/badge/video-MP4-4d52b4)](https://github.com/hcycyxx/AI-video/releases)
 [![WebGL 互动场景](https://img.shields.io/badge/interactive-WebGL-037765)](bottle-ocean-60fps/)
 
@@ -34,6 +34,10 @@
 
 **白鲸号：门的另一边** · 第 16 秒，看列车前后的光线。到了回程，门里的世界换了。
 
+[![《逐潮号》车顶后视，车尾上方出现一对红眼](tide-abyss/poster.jpg)](tide-abyss/)
+
+**逐潮号 · 噬轨深渊** · 数出牙齿咬实和车钩崩开之间的 24 帧。洞口之后，开头的三个音换了一种唱法。
+
 以上均为成片截帧。点击画面可查看对应工程。
 
 ## 片单与下载
@@ -42,6 +46,7 @@
 
 | 作品与源码 | 时长 | 画面 | 原片下载 |
 | :--- | ---: | :--- | :--- |
+| [逐潮号 · 噬轨深渊](tide-abyss/) | 0:50 | 1920×1080 · 60 fps | [MP4 · 248.9 MiB](https://github.com/hcycyxx/AI-video/releases/download/v2026.12.13.2/tide-abyss-v2026.12.13.2-1080p60.mp4) · [WAV · 13.7 MiB](https://github.com/hcycyxx/AI-video/releases/download/v2026.12.13.2/tide-abyss-v2026.12.13.2-master-48k24.wav) · [工程 · 1.7 MiB](https://github.com/hcycyxx/AI-video/releases/download/v2026.12.13.2/tide-abyss-v2026.12.13.2-source.zip) |
 | [白鲸号：门的另一边 · White Whale](beluga-portal/) | 0:36 | 1920×1080 · 60 fps | [MP4 · 136.7 MiB](https://github.com/hcycyxx/AI-video/releases/download/v2026.12.13.1/beluga-portal-v2026.12.13.1-1080p60.mp4) · [WAV · 13.2 MiB](https://github.com/hcycyxx/AI-video/releases/download/v2026.12.13.1/beluga-portal-v2026.12.13.1-master-f32.wav) · [工程 · 4.7 MiB](https://github.com/hcycyxx/AI-video/releases/download/v2026.12.13.1/beluga-portal-v2026.12.13.1-source.zip) |
 | [倒悬海 · The Sea Above](the-sea-above/) | 2:00 | 1920×1080 · 60 fps | [MP4 · 473.8 MiB](https://github.com/hcycyxx/AI-video/releases/download/v2026.12.13/the-sea-above-v2026.12.13-1080p60.mp4) · [WAV · 33.0 MiB](https://github.com/hcycyxx/AI-video/releases/download/v2026.12.13/the-sea-above-v2026.12.13-master-48k24.wav) · [工程与 MIDI](https://github.com/hcycyxx/AI-video/releases/download/v2026.12.13/the-sea-above-v2026.12.13-source.zip) |
 | [鹈鹕飞车手：超越时间 · PIP Overtake](pip-overtake/) | 1:00 | 1920×1080 · 60 fps | [MP4 · 271.1 MiB](https://github.com/hcycyxx/AI-video/releases/download/v2026.12.12.3/pip-overtake-v2026.12.12.3-1080p60.mp4) |
@@ -64,6 +69,8 @@
 原片在 [GitHub Releases](https://github.com/hcycyxx/AI-video/releases) 的 **Assets** 里单独下载。想确认文件完整，可用 PowerShell 运行 `Get-FileHash .\bottle-ocean-60fps.mp4 -Algorithm SHA256`，与 [SHA-256 清单](docs/SHA256SUMS.txt) 对照。
 
 ## 从哪里开始改
+
+- **想给追逐戏重新配乐**：打开[逐潮号工程](tide-abyss/)的 `score.py`，先听 10.58 秒的闷响，再改 10.98 秒的金属断裂声。
 
 - **想试一扇门里的两个世界**：下载并解压[白鲸号工程](https://github.com/hcycyxx/AI-video/releases/download/v2026.12.13.1/beluga-portal-v2026.12.13.1-source.zip)，打开 index.html。用方向键停在 16.35 秒，沿车厢看看哪些地方先被环门遮住。声音在[配乐脚本](beluga-portal/score.py)，互动页面本身无声。
 - **想让车手闯进黑洞**：下载[鹈鹕飞车手工程](https://github.com/hcycyxx/AI-video/releases/download/v2026.12.12.3/pip-overtake-v2026.12.12.3-source.zip)，先从[飞行轨迹](pip-overtake/src/trajectory.js)改镜头，再看[引力透镜](pip-overtake/src/hole.glsl)如何把吸积盘的背面映到黑洞上方。第一次构建先按说明生成贴图。
